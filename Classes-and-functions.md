@@ -1,6 +1,6 @@
 This section of documentation outlines the purpose and functionality of each function built into the library <em>regardless</em> of data type or class. But if there is a function (which there is) that has the same name but different implementation based on the data type, both examples and documentation will be listed accordingly.
 
-**IsTrue **- Checks if the variable passed into the	Contract is true and will throw an error if it is false.
+**IsTrue**- Checks if the variable passed into the	Contract is true and will throw an error if it is false.
 
 	myVar: boolean = false;
 	Contract.In(myVar).IsTrue();
