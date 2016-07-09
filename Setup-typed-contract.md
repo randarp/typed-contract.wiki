@@ -11,5 +11,3 @@ If your project is fairly simple or you don't want to use a package manager
 If you would prefer to use a package manager, you will need NPM to install typed-contract.  
 
 1. Install it into your project: npm install typed-contract –save
-
-# Accessing typed-contract
