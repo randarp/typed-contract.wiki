@@ -257,7 +257,7 @@ This section of documentation outlines the purpose and functionality of each fun
 	Contract.In(myVar).EndsWith(compareTo);
 	// returns true, no error thrown`
 
-**NotEndsWith** - Checks if the variable passed into the TypedContract as a pre or post condition does not end with a certain value, which is specified in the argument passed into the function. The TypedContract will throw an error if the pre or post condition does not end with the value passed into the function as an argument.
+**NotEndsWith** - Checks if the variable passed into the TypedContract as a pre or post condition does not end with a certain value, which is specified in the argument passed into the function. The TypedContract will throw an error if the pre or post condition does end with the value passed into the function as an argument.
 
 	myVar: string = "This is a TypeScript Library";
 	compareTo: string= "Library";
