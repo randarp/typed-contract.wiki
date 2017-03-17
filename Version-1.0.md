@@ -1,0 +1,1 @@
+## This documentation is for 1.0.  For the current version, see [here](https://github.com/randarp/typed-contract/wiki).
